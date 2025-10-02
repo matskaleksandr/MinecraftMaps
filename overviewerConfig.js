@@ -23,11 +23,12 @@ var overviewerConfig = {
         "LOWERRIGHT": 2
     },
     "worlds": [
-        "myworld"
+        "POIT world",
+        "ICOLD world"
     ],
     "map": {
         "debug": false,
-        "cacheTag": "1759337398",
+        "cacheTag": "1759419320",
         "north_direction": "lower-left",
         "controls": {
             "pan": true,
@@ -41,14 +42,14 @@ var overviewerConfig = {
     },
     "tilesets": [
         {
-            "name": "\u041c\u0438\u0440 \u041f\u041e\u0418\u0422\u043e\u0432",
+            "name": "\u041c\u0438\u0440 \u041f\u041e\u0418\u0422\u043e\u0432 (\u0423\u043b\u044c\u0442\u0440\u0430-\u0434\u0435\u0442\u0430\u043b\u044c)",
             "zoomLevels": 10,
             "defaultZoom": 1,
             "maxZoom": 10,
             "path": "normalrender",
             "base": "",
-            "bgcolor": "#1a1a1a",
-            "world": "myworld",
+            "bgcolor": "#000000",
+            "world": "POIT world",
             "last_rendertime": 1663277281,
             "imgextension": "png",
             "isOverlay": false,
@@ -65,6 +66,34 @@ var overviewerConfig = {
                 0,
                 77,
                 0
+            ],
+            "north_direction": 0
+        },
+        {
+            "name": "World ICOLD 1 (\u0423\u043b\u044c\u0442\u0440\u0430-\u0434\u0435\u0442\u0430\u043b\u044c)",
+            "zoomLevels": 22,
+            "defaultZoom": 1,
+            "maxZoom": 22,
+            "path": "secondrender",
+            "base": "",
+            "bgcolor": "#000000",
+            "world": "ICOLD world",
+            "last_rendertime": 1759075693,
+            "imgextension": "png",
+            "isOverlay": false,
+            "poititle": "Markers",
+            "showlocationmarker": true,
+            "center": [
+                192,
+                115,
+                202
+            ],
+            "lastrenderversion": 2,
+            "minZoom": 0,
+            "spawn": [
+                192,
+                115,
+                202
             ],
             "north_direction": 0
         }
